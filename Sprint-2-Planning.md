@@ -26,3 +26,9 @@ As a product owner, I Vikram Rawal want:
 7. 
 
 8. # UNFINISHED 
+
+# Standup Meeting
+
+Below is a picture of Sprint Planning Standup meeting.
+
+![IMG_0029](https://user-images.githubusercontent.com/43788599/57096531-836f5b80-6ce3-11e9-9b91-190d97a68948.JPG)
