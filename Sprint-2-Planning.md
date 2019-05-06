@@ -37,4 +37,5 @@ Below is a picture of Sprint Planning Standup meeting.
 
 Below is a picture of our projected user-story completion rate visualized by a burndown chart
 
-![Projected User Story Completion_ Sprint 2](https://user-images.githubusercontent.com/43788599/57148616-f63a0e80-6d97-11e9-893e-ba183daafaf5.png)
+![Projected User Story Completion_ Sprint 2 (1)](https://user-images.githubusercontent.com/43788599/57203278-9d779b00-6f7c-11e9-8a81-c0a79213bdbf.png)
+
