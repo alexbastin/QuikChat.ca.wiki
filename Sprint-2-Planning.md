@@ -4,7 +4,7 @@
 
 **Vikram Rawal:** Product Owner, Back-End Coder
 
-Both Alex and Vikram will work
+These roles are made to be fluid; you can work on tasks that aren't necessarily within your responsibilities. 
 
 
 # Our Ambitious User-Stories
